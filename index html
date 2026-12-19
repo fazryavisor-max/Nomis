@@ -88,13 +88,13 @@ function redirectRandom(){
 
 
 /* =========================
-   AMBIL ID VIDEO DARI URL
+   AMBIL ID VIDEO DINAMIS
 ========================= */
 
-const path = window.location.pathname;
+const hash = window.location.hash;
 
 const id = decodeURIComponent(
-    path.split("/").filter(Boolean).pop() || ""
+    hash.replace(/^#\/?/, '')
 );
 
 
